@@ -1,0 +1,7 @@
+# Godot cache and local outputs
+.godot/
+shots/
+test_out/
+
+# Installed by setup.ps1 (pinned + checksum-verified), not vendored
+.tools/

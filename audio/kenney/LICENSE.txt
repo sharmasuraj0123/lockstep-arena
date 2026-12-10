@@ -1,0 +1,4 @@
+Sound effects from Kenney (www.kenney.nl), CC0 1.0:
+- engine.ogg, skid.ogg, impact.ogg: github.com/KenneyNL/Starter-Kit-Racing
+- walking.ogg, jump.ogg, land.ogg, coin.ogg: github.com/KenneyNL/Starter-Kit-3D-Platformer
+https://creativecommons.org/publicdomain/zero/1.0/
